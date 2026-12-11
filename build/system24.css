@@ -8,7 +8,7 @@
     font-weight: 400;
     src:
         local('asciid'),
-        url('https://refact0r.github.io/system24/assets/asciid.woff') format('woff');
+        url('https://git.m3v.dev/m3v64/system24/assets/asciid.woff') format('woff');
 }
 
 body {
@@ -253,7 +253,7 @@ body {
     }
     .content_oDjP9R::before {
         display: block;
-        content: url('https://raw.githubusercontent.com/refact0r/system24/refs/heads/main/assets/cats.gif');
+        content: url('https://git.m3v.dev/m3v64/system24/assets/cats.gif');
     }
     .text_oDjP9R {
         position: static;
