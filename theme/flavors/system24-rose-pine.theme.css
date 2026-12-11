@@ -4,15 +4,15 @@
  * @author refact0r
  * @version 2.1.0
  * @invite nz87hXyvcy
- * @website https://github.com/refact0r/system24
- * @source https://github.com/refact0r/system24/blob/master/theme/system24-rose-pine.theme.css
+ * @website https://git.m3v.dev/m3v64/system24
+ * @source https://git.m3v.dev/m3v64/system24/src/branch/main/theme/flavors/system24-rose-pine.theme.css
  * @authorId 508863359777505290
  * @authorLink https://www.refact0r.dev
  * @donate https://ko-fi.com/refact0r
 */
 
 /* import theme modules */
-@import url('https://git.m3v.dev/m3v64/system24/build/system24.css');
+@import url('https://git.m3v.dev/m3v64/system24/src/branch/main/build/system24.css');
 
 body {
     /* font, change to '' for default discord font */
