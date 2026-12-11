@@ -75,7 +75,7 @@
     }
     .content_oDjP9R::before {
         display: block;
-        content: url('https://git.m3v.dev/m3v64/system24/assets/cats.gif');
+        content: url('https://git.m3v.dev/m3v64/system24/raw/branch/main/assets/cats.gif');
     }
     .text_oDjP9R {
         position: static;
